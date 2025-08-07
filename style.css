@@ -1,0 +1,77 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(./outside-bg.jpg);
+    background-size: cover;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+.card{
+width: 420px;
+height: 420px;
+position: relative;
+margin-top: 210px;
+
+
+ backdrop-filter: blur(24px) saturate(200%); 
+ -webkit-backdrop-filter: blur(24px) saturate(200%); 
+ background-color: rgb(255, 255, 255); 
+ border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.18); 
+ box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+
+
+
+
+}
+.card img{
+    width: 100px;
+    height: 100px;
+}
+.input{
+    width: 400px;
+    height: 40px;
+
+    background-color: rgb(228, 231, 233);
+    border-radius: 5px;
+    border: none;
+    
+}
+button{
+    width: 150px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: blueviolet;
+    color: rgb(255, 255, 255);
+    margin-top: 35px;
+}
+h2{
+    margin-left: -130px;
+}
+img{
+    margin-left: 260px;
+}
+h3{
+    margin-left: -350px;
+}
+.a{
+    position: relative;
+
+    top: 20px;
+}
+.radio{
+ 
+   position: relative;
+   left: -170px; 
+   top: 30px;
+}
+.w{
+    position: relative;
+    left: -130px;
+    top: 8px;
+}
